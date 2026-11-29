@@ -33,6 +33,10 @@ The three papers are independently understandable and intended for separate publ
 
 **Independent companion study:** [Functional Equivalence Mapping in Primate Enhancer Evolution, documented v1.2 PDF](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.2.pdf) · [Complete original archive](papers/02-primate-enhancer-fem/) · [Validation](validation/). The [v1.3 review PDF](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.3_review.pdf) exists in the archive but its content and checksum have not yet been independently inspected. All original paths, versioned files, null results and validation records remain unchanged. The historical references to Paper 2 below refer to the former enhancer track, not the new manuscript. The new direction does not establish new biochemical or evolutionary mechanisms.
 
+## Functional inheritance — new research method (28 November 2026)
+
+[Functional Inheritance Matrix v1.0](research/functional-inheritance/v1.0/) · [14-function comparison matrix](research/functional-inheritance/v1.0/matrix.csv) · [Transition evidence template](research/functional-inheritance/v1.0/transition-template.csv) · [Paper 1 integrated v13 FIM candidate source](papers/01-architectural-economy/source-v13-fim-draft/). Identify critical roles independently of survival and trace their conservation, integration, substitution, virtualization or elimination. Documented lineages and cross-family analogies are distinguished. No new hardware or biological results; v11 is the documented baseline, v12 review remains unreconciled, and the new PDF has not yet been built.
+
 ## Paper 1 — integrated v11
 
 [Integrated v11 PDF](papers/01-architectural-economy/Architectural_Economy_v11.pdf) · [Editable source, build and revision record](papers/01-architectural-economy/source-v11/) · [Publication verification](papers/01-architectural-economy/source-v11/PUBLISHED.json). The H100 architecture and the two CPU parallel-workload studies now appear in the main argument. No hardware measurement or new genomic result is claimed. v10 and all earlier versions remain preserved.
