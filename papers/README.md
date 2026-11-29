@@ -1,5 +1,9 @@
 # Manuscript archive
 
+## Paper 1 — FIM integrated source candidate (28 November 2026)
+
+[Full v11-based v13 FIM review source and build instructions](01-architectural-economy/source-v13-fim-draft/) · [Method and seed matrix](../research/functional-inheritance/v1.0/). Earlier manuscript items and versions remain intact; v12 reconciliation and PDF QA pending.
+
 ## Integrated Paper 1 v11
 
 - [Architectural Economy v11 (PDF)](01-architectural-economy/Architectural_Economy_v11.pdf) · [Source, figures and revision history](01-architectural-economy/source-v11/) · [Verified publication record](01-architectural-economy/source-v11/PUBLISHED.json).
