@@ -11,6 +11,10 @@ Use this list to locate the current research tracks. The three additional review
 - **Independent primate enhancer companion:** [v1.3 review PDF (unverified review artifact)](../papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.3_review.pdf) · [documented v1.2 PDF](../papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.2.pdf) · [all versions](../papers/02-primate-enhancer-fem/).
 - **Open Lab:** [live exhibit](https://project-atlas-lab.duckdns.org/atlas/catalase-fem/open-lab/) · [versioned release package and checksums](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/releases/catalase-open-lab/v1.1) · [website source](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/atlas/catalase-fem).
 
+## Functional Inheritance Matrix — 28 November 2026
+
+[Method, matrix and transition template](../research/functional-inheritance/v1.0/) published as prospective research. [Paper 1 v13 FIM candidate](../papers/01-architectural-economy/source-v13-fim-draft/) is complete editable source based on v11, with all 244 original items retained. It is not a verified successor to the unreconciled v12 review PDF. Build, PDF inspection and independent review pending. Existing publication designations below remain unchanged.
+
 ## Current portfolio decision
 
 | Track | Current developmental/review edition | Status |
