@@ -7,6 +7,10 @@ Randall S. Young, Ed.S. · Independent Researcher, Indiana, USA · [ORCID 0009-0
 Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working research portfolio, established 25 November 2026. Manuscripts are not peer reviewed.
 
 
+## Explore Project Atlas
+
+[Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Current resource links — 27 November 2026
 
 Use this list to locate the current research tracks. The three additional review PDFs listed below exist as nonempty Git blobs; their contents and relationship to the documented manuscripts have not been independently verified. They are not asserted to supersede the documented editions.
@@ -15,7 +19,7 @@ Use this list to locate the current research tracks. The three additional review
 - **Paper 2 (current):** [Peroxide management v0.1 manuscript](papers/02-peroxide-management/manuscript-v0.1.md) · [protocol](papers/02-peroxide-management/PROTOCOL.md) · [system results](papers/02-peroxide-management/SYSTEM_RESULTS.json) · [preservation ledger](papers/02-peroxide-management/PRESERVATION.md). No PDF of the new Paper 2 exists in this tree.
 - **Paper 3:** [v0.6 Markdown](papers/03-augmented-investigator/The_Augmented_Investigator_v0.6.md) · [v0.6 review PDF (unverified review artifact)](papers/03-augmented-investigator/The_Augmented_Investigator_v0.6_review.pdf) · [v0.5 verified historical PDF](papers/03-augmented-investigator/The_Augmented_Investigator_v0.5.pdf).
 - **Independent primate enhancer companion:** [v1.3 review PDF (unverified review artifact)](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.3_review.pdf) · [documented v1.2 PDF](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.2.pdf) · [all versions](papers/02-primate-enhancer-fem/).
-- **Open Lab:** [live exhibit](https://project-atlas-lab.duckdns.org/atlas/catalase-fem/open-lab/) · [versioned release package and checksums](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/releases/catalase-open-lab/v1.1) · [website source](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/atlas/catalase-fem).
+- **Open Lab:** [live exhibit](https://randosy.github.io/project-atlas/atlas/catalase-fem/open-lab/) · [versioned release package and checksums](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/releases/catalase-open-lab/v1.1) · [website source](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/atlas/catalase-fem).
 
 ## Three standalone publications
 
