@@ -11,6 +11,12 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
 
+## Four-paper research program — start here
+
+**Conceptual reading order: 4 → 1 → 2 → 3.** Origin → Economy → Continuity → Inquiry. Original publication/discovery numbering remains unchanged.
+
+[The intellectual journey — metacognitive recovery guide](docs/RESEARCH_SEQUENCE.md) · [Paper 4: The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/) · [Working manuscript](papers/04-architectural-bootstrap/manuscript-v0.1.md). New separate track on pre-genomic self-assembly, autocatalysis, initiation, memory and inheritance. Preliminary CPU model; no demonstrated biological origin mechanism or physical GPU result. Earlier papers and Paper 1 v14 bridge remain intact.
+
 ## Functional scaling and pre-genomic bootstrap — 2 December 2026
 
 [Paper 1 v14 scaling review candidate](papers/01-architectural-economy/source-v14-scaling-draft/) · [Pre-genomic bootstrap / BIOS evidence map](papers/01-architectural-economy/source-v14-scaling-draft/PRE_GENOMIC_BOOTSTRAP.md). Preserves v13 FIM source; adds prospective scaling and bootstrap hypotheses S1/S2, instruction-level PDP-8 results and staged chemical memory, autocatalysis, inheritance and evolvability research. Source only; PDF build and earlier v12 reconciliation pending. No new biological results or origin-of-life claim.
