@@ -11,6 +11,10 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
 
+## Functional scaling and pre-genomic bootstrap — 2 December 2026
+
+[Paper 1 v14 scaling review candidate](papers/01-architectural-economy/source-v14-scaling-draft/) · [Pre-genomic bootstrap / BIOS evidence map](papers/01-architectural-economy/source-v14-scaling-draft/PRE_GENOMIC_BOOTSTRAP.md). Preserves v13 FIM source; adds prospective scaling and bootstrap hypotheses S1/S2, instruction-level PDP-8 results and staged chemical memory, autocatalysis, inheritance and evolvability research. Source only; PDF build and earlier v12 reconciliation pending. No new biological results or origin-of-life claim.
+
 ## PDP-8 Information Accounting Laboratory — 2 December 2026
 
 [Executed instruction-level pilot v0.1](research/pdp8-information-lab/v0.1/README.md) · [reproducible Python source](research/pdp8-information-lab/v0.1/lab.py). Paper 1 companion: 420 fault-free comparisons, 16,272 modeled pre-execution bit flips; at 32 outputs sharing reduces instruction words from 385 to 141 but increases modeled memory cycles from 641 to 897. Fault outcomes depend on endpoint and scope. Restricted CPU model, not hardware or biological evidence; independent emulator replication and biological provenance audit pending. Existing manuscripts unchanged.
