@@ -17,6 +17,10 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [The intellectual journey — metacognitive recovery guide](docs/RESEARCH_SEQUENCE.md) · [Paper 4: The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/) · [Working manuscript](papers/04-architectural-bootstrap/manuscript-v0.1.md). New separate track on pre-genomic self-assembly, autocatalysis, initiation, memory and inheritance. Preliminary CPU model; no demonstrated biological origin mechanism or physical GPU result. Earlier papers and Paper 1 v14 bridge remain intact.
 
+## Four-paper research program — START HERE
+
+[Metacognitive research continuity map](docs/RESEARCH_CONTINUITY.md) · [Paper 4 — The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/v0.1/) · [Continuation protocol](papers/04-architectural-bootstrap/v0.1/CONTINUE.md). Paper 4 is a separate working manuscript on pre-genomic self-assembly, autocatalysis, initialization, inheritance and evolvability. Initial 4,800-network CPU pilot is exploratory; GPU and chemical validation pending. Papers 1–3 remain intact.
+
 ## Functional scaling and pre-genomic bootstrap — 2 December 2026
 
 [Paper 1 v14 scaling review candidate](papers/01-architectural-economy/source-v14-scaling-draft/) · [Pre-genomic bootstrap / BIOS evidence map](papers/01-architectural-economy/source-v14-scaling-draft/PRE_GENOMIC_BOOTSTRAP.md). Preserves v13 FIM source; adds prospective scaling and bootstrap hypotheses S1/S2, instruction-level PDP-8 results and staged chemical memory, autocatalysis, inheritance and evolvability research. Source only; PDF build and earlier v12 reconciliation pending. No new biological results or origin-of-life claim.
@@ -39,7 +43,7 @@ Use this list to locate the current research tracks. The three additional review
 - **Independent primate enhancer companion:** [v1.3 review PDF (unverified review artifact)](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.3_review.pdf) · [documented v1.2 PDF](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.2.pdf) · [all versions](papers/02-primate-enhancer-fem/).
 - **Open Lab:** [live exhibit](https://randosy.github.io/project-atlas/atlas/catalase-fem/open-lab/) · [versioned release package and checksums](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/releases/catalase-open-lab/v1.1) · [website source](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/atlas/catalase-fem).
 
-## Three standalone publications
+## Existing three-paper foundation (Paper 4 introduced above)
 
 | Paper | Latest review manuscript | Research contribution | Status |
 |---|---|---|---|
