@@ -1,4 +1,7 @@
 # The Architectural Bootstrap — v1.0 preprint candidate
+
+**Superseded for current citation by [v1.0.1 corrected methodological pilot](../preprint-v1.0.1/).** This original version is retained as a historical record.
+
 2 December 2026. Randall S. Young, Ed.S. (ORCID 0009-0003-1657-0243).
 
 [Read the manuscript](manuscript.md) · [CPU reproduction source](reproduce.py) · [Earlier v0.1 working manuscript](../manuscript-v0.1.md) · [Metacognitive recovery guide](../../../docs/RESEARCH_SEQUENCE.md).

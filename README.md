@@ -15,9 +15,9 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [The Architecture Before the Genome: successor-investigator handoff](research/continuity/architecture_before_genome_handoff.md) — the full AI-readable charter, evidence baseline, hypotheses, evidence gates, 2026–2029 roadmap and first reproducibility experiment. The original Markdown is preserved byte-for-byte (SHA-256 `ebcfbd52bd00c976691b27bba5ae24ce9e7477bfa2b6ee059e228b9a1e0fe34a`). Proposed research plan, not a peer-reviewed scientific result. The original formatted PDF remains to be archived.
 
-## Paper 4 — v1.0 illustrated preprint candidate (2 December 2026)
+## Paper 4 — v1.0.1 corrected working methodological pilot (2 December 2026)
 
-[The Architectural Bootstrap: manuscript and reproduction](papers/04-architectural-bootstrap/preprint-v1.0/) · [Scientific manuscript](papers/04-architectural-bootstrap/preprint-v1.0/manuscript.md) · [CPU reproduction](papers/04-architectural-bootstrap/preprint-v1.0/reproduce.py). Design-criteria mining of conventional digital architecture for biological initialization. 700 network trials reproduced; deterministic chemical-memory pilot and step-halving check. Local illustrated PDF prepared; binary archival, specialist review, physical CUDA execution and DOI deposit pending. Earlier versions preserved.
+[The Architectural Bootstrap: corrected v1.0.1 PDF](papers/04-architectural-bootstrap/preprint-v1.0.1/The_Architectural_Bootstrap_v1.0.1.pdf) · [Corrected manuscript and reproduction](papers/04-architectural-bootstrap/preprint-v1.0.1/) · [Earlier v1.0 archive](papers/04-architectural-bootstrap/preprint-v1.0/). Working methodological pilot, not peer reviewed. Editorial corrections only; all original experimental results preserved. A unified kinetic/stochastic bridge is proposed for v2.0. Physical CUDA execution, independent validation and DOI registration remain unconfirmed.
 
 ## Four-paper research program — start here
 
