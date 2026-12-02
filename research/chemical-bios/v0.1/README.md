@@ -1,0 +1,6 @@
+# Chemical BIOS CUDA pilot v0.1
+Companion to [Paper 4](../../../papers/04-architectural-bootstrap/v0.1/README.md). Python graph model, C++/CUDA comparison and baseline summary. No GPU run or chemical result. Seed 20261202, 4,800 networks. The strict metric is any nonempty constructively accessible subset, not entire RAF startup. See manuscript for limitations.
+Generate identical per-network binary inputs: `python pilot.py --trials 200 --out results`.
+Linux CPU validation: `g++ -O3 -std=c++14 -x c++ compare.cu -o compare_cpu`, then `./compare_cpu results/*.bin`.
+Windows Quadro M4000: use a compatible NVIDIA driver, CUDA 12.x toolkit supporting sm_52 and MSVC toolchain; from x64 Native Tools Command Prompt: `nvcc -O3 -std=c++14 -arch=sm_52 compare.cu -o compare.exe`; run `compare.exe results\n5_f4.bin`. CUDA 13 removed offline Maxwell compilation. Verify hardware execution separately; no speedup yet.
+Original downloadable archive SHA256: 44ce8b3f17435f7243dc7fa7a6e6c812e51c36d7f752b1f57b0d4d3015be1413. Original archive includes binary inputs and CPU logs; those binaries are not committed here, but can be regenerated with the fixed-seed source. Original source hashes: pilot.py fb651ae447b407cb6bebe35736879c9e9d3ed6bc0b0398ae697be024a42773ea; compare.cu 6d254e1c51ca411a730dd2d98f64b45bf5287744642e4e9901320cf8abd2f59c.
