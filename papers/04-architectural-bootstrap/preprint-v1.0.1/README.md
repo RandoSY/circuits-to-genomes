@@ -1,5 +1,7 @@
 # The Architectural Bootstrap — v1.0.1 (editorial correction)
 
+**Superseded for current use by [v1.1 expanded illustrated edition](../preprint-v1.1/).** This corrected earlier edition remains preserved unchanged as an archival record.
+
 2 December 2026. Randall S. Young, Ed.S. · ORCID 0009-0003-1657-0243. Working methodological pilot, openly shared for feedback; not peer reviewed.
 
 [Corrected eight-page illustrated PDF](The_Architectural_Bootstrap_v1.0.1.pdf) · [Corrected manuscript](manuscript.md) · [CPU reproduction](reproduce.py) · [Earlier v1.0 archival record](../preprint-v1.0/README.md).
