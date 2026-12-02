@@ -11,6 +11,10 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
 
+## Paper 4 — v1.0 illustrated preprint candidate (2 December 2026)
+
+[The Architectural Bootstrap: manuscript and reproduction](papers/04-architectural-bootstrap/preprint-v1.0/) · [Scientific manuscript](papers/04-architectural-bootstrap/preprint-v1.0/manuscript.md) · [CPU reproduction](papers/04-architectural-bootstrap/preprint-v1.0/reproduce.py). Design-criteria mining of conventional digital architecture for biological initialization. 700 network trials reproduced; deterministic chemical-memory pilot and step-halving check. Local illustrated PDF prepared; binary archival, specialist review, physical CUDA execution and DOI deposit pending. Earlier versions preserved.
+
 ## Four-paper research program — start here
 
 **Conceptual reading order: 4 → 1 → 2 → 3.** Origin → Economy → Continuity → Inquiry. Original publication/discovery numbering remains unchanged.
