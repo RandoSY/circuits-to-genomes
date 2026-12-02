@@ -19,7 +19,7 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 ## Four-paper research program — START HERE
 
-[Metacognitive research continuity map](docs/RESEARCH_CONTINUITY.md) · [Paper 4 — The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/v0.1/) · [Continuation protocol](papers/04-architectural-bootstrap/v0.1/CONTINUE.md). Paper 4 is a separate working manuscript on pre-genomic self-assembly, autocatalysis, initialization, inheritance and evolvability. Initial 4,800-network CPU pilot is exploratory; GPU and chemical validation pending. Papers 1–3 remain intact.
+[Metacognitive research continuity map](docs/RESEARCH_CONTINUITY.md) · [Paper 4 — The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/v0.1/) · [Continuation protocol](papers/04-architectural-bootstrap/v0.1/CONTINUE.md). Paper 4 is a separate working manuscript on pre-genomic self-assembly, autocatalysis, initialization, inheritance and evolvability. [Chemical BIOS CUDA laboratory](research/chemical-bios/v0.1/) — exact source and baseline results. Initial 4,800-network CPU pilot is exploratory; GPU and chemical validation pending. Papers 1–3 remain intact.
 
 ## Functional scaling and pre-genomic bootstrap — 2 December 2026
 
