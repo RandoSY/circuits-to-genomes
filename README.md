@@ -11,6 +11,10 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
 
+## Conserved Gene Laboratory — 2 December 2026
+
+[From Bacteria to Humans: Python and CUDA v0.2](research/conserved-gene-lab/v0.2/README.md) · [ordinary Python](research/conserved-gene-lab/v0.2/cpu.py) · [CUDA Python](research/conserved-gene-lab/v0.2/gpu.py) · [independent BLASTP validation](research/conserved-gene-lab/v0.2/validate.py). Companion study of protein-sequence similarity and computational architecture: 90,940,918 potential comparisons in the EBI 2025_04 dataset. CPU/simulator equivalence tested on synthetic inputs, including 240 independent set-based pair scores; real reference-data analysis, BLASTP and hardware verification pending. No manuscripts changed and no biological findings claimed.
+
 ## Current resource links — 27 November 2026
 
 Use this list to locate the current research tracks. The three additional review PDFs listed below exist as nonempty Git blobs; their contents and relationship to the documented manuscripts have not been independently verified. They are not asserted to supersede the documented editions.
