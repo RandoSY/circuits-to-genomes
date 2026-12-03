@@ -1,0 +1,141 @@
+{
+  "scope": "Independent JavaScript recalculation from archived aligned FASTA; descriptive convenience panel, not dated demographic inference",
+  "reference_coordinates": "rCRS 577–16023 inclusive, excluding reference gaps and every site not ACGT in all eight; broad non-control region, not exact PNAS mask",
+  "input_sha256": "e64a72a67a9b907e0e240103a7fde85faea9f15bba7d7587197c36fea211c014",
+  "results": {
+    "complete_case": {
+      "columns": 16561,
+      "groups": {
+        "Neanderthal / modern human": {
+          "pairs": 6,
+          "mean": 0.012147012056437817,
+          "min": 0.011955799770545257,
+          "max": 0.012318096733289053
+        },
+        "Neanderthal / Neanderthal": {
+          "pairs": 15,
+          "mean": 0.0011955799770545258,
+          "min": 0,
+          "max": 0.0027776100477024334
+        },
+        "Denisovan / modern human": {
+          "pairs": 1,
+          "mean": 0.023247388442726887,
+          "min": 0.023247388442726887,
+          "max": 0.023247388442726887
+        },
+        "Denisovan / Neanderthal": {
+          "pairs": 6,
+          "mean": 0.02266368778052855,
+          "min": 0.0223416460358674,
+          "max": 0.02288509147998309
+        }
+      },
+      "zero_pairs": [
+        [
+          "Vindija 33.25",
+          "Feldhofer 1"
+        ]
+      ],
+      "leave_one_neanderthal_out": [
+        {
+          "omit": "Vindija 33.16",
+          "mean": 0.0013042690658776643,
+          "pairs": 10
+        },
+        {
+          "omit": "Feldhofer 1",
+          "mean": 0.0013525753275768371,
+          "pairs": 10
+        },
+        {
+          "omit": "Feldhofer 2",
+          "mean": 0.0013646518930016303,
+          "pairs": 10
+        },
+        {
+          "omit": "El Sidron 1253",
+          "mean": 0.0013284221967272507,
+          "pairs": 10
+        },
+        {
+          "omit": "Vindija 33.25",
+          "mean": 0.0013525753275768371,
+          "pairs": 10
+        },
+        {
+          "omit": "Mezmaiskaya 1",
+          "mean": 0.0004709860515669344,
+          "pairs": 10
+        }
+      ]
+    },
+    "coding_region_complete_case": {
+      "columns": 15446,
+      "groups": {
+        "Neanderthal / modern human": {
+          "pairs": 6,
+          "mean": 0.01065000647416807,
+          "min": 0.010488152272432992,
+          "max": 0.010811860675903147
+        },
+        "Neanderthal / Neanderthal": {
+          "pairs": 15,
+          "mean": 0.0008589062972074755,
+          "min": 0,
+          "max": 0.002136475462903017
+        },
+        "Denisovan / modern human": {
+          "pairs": 1,
+          "mean": 0.021364754629030168,
+          "min": 0.021364754629030168,
+          "max": 0.021364754629030168
+        },
+        "Denisovan / Neanderthal": {
+          "pairs": 6,
+          "mean": 0.02041520997885105,
+          "min": 0.020199404376537614,
+          "max": 0.02065259614139583
+        }
+      },
+      "zero_pairs": [
+        [
+          "Vindija 33.25",
+          "Feldhofer 1"
+        ]
+      ],
+      "leave_one_neanderthal_out": [
+        {
+          "omit": "Vindija 33.16",
+          "mean": 0.0009063835297164313,
+          "pairs": 10
+        },
+        {
+          "omit": "Feldhofer 1",
+          "mean": 0.0009840735465492683,
+          "pairs": 10
+        },
+        {
+          "omit": "Feldhofer 2",
+          "mean": 0.0009840735465492683,
+          "pairs": 10
+        },
+        {
+          "omit": "El Sidron 1253",
+          "mean": 0.0009840735465492683,
+          "pairs": 10
+        },
+        {
+          "omit": "Vindija 33.25",
+          "mean": 0.0009840735465492683,
+          "pairs": 10
+        },
+        {
+          "omit": "Mezmaiskaya 1",
+          "mean": 0.00031076006733134795,
+          "pairs": 10
+        }
+      ]
+    }
+  }
+}
