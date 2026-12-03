@@ -3,6 +3,9 @@
 
 Can surviving genetic information reveal events before recorded history? Start with a few mitochondrial genomes, measure differences, then challenge the claim of a major late-Neanderthal maternal-lineage turnover. This is a new companion investigation, not a fifth paper or a completed replication.
 
+## Plain-English Quick Start
+Read [QUICK_START.md](QUICK_START.md) or the [illustrated web field guide](https://randosy.github.io/project-atlas/atlas/biological-time-machine/quick-start.html) before installing software.
+
 ## Start here (Windows or Linux)
 Install Python 3, NumPy, Biopython and MAFFT (available via conda-forge/bioconda or WSL). Ensure mafft is on PATH.
 ```sh
