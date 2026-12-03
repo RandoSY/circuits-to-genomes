@@ -1,0 +1,44 @@
+name: Preserve Biological Time Machine reference data
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive-biological-time-machine-panel.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47155056215
+          name: biological-time-machine-reference-panel
+          path: /tmp/atlas-reference-panel
+      - name: Verify and preserve immutable result files
+        run: |
+          set -euo pipefail
+          cd /tmp/atlas-reference-panel
+          sha256sum -c SHA256SUMS.txt
+          echo 'e64a72a67a9b907e0e240103a7fde85faea9f15bba7d7587197c36fea211c014  aligned.fa' | sha256sum -c -
+          python - <<'PY'
+          import json
+          r=json.load(open('results.json'))
+          assert r['samples']==8 and r['columns']==16578 and r['pairs']==28 and r['excluded_pairs']==0 and r['tree_written']
+          PY
+          cd "$GITHUB_WORKSPACE"
+          dest=research/biological-time-machine/results/reference-panel-2026-12-03/data
+          mkdir -p "$dest"
+          for f in raw.fa aligned.fa manifest.json distances.csv results.json tree.nwk panel-summary.json SHA256SUMS.txt mafft-version.txt; do
+            if test -e "$dest/$f"; then cmp "/tmp/atlas-reference-panel/$f" "$dest/$f"; else cp "/tmp/atlas-reference-panel/$f" "$dest/$f"; fi
+          done
+          git add "$dest"
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Archive exact verified mitochondrial reference-panel results from run 47155056215'
+          git push origin HEAD:main
