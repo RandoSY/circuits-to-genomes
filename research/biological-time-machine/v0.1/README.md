@@ -6,6 +6,8 @@ Can surviving genetic information reveal events before recorded history? Start w
 ## Plain-English Quick Start
 Read [QUICK_START.md](QUICK_START.md) or the [illustrated web field guide](https://randosy.github.io/project-atlas/atlas/biological-time-machine/quick-start.html) before installing software.
 
+[Download the original four-page field guide (PDF)](DNA-The-Biological-Time-Machine-Guide.pdf).
+
 ## Start here (Windows or Linux)
 Install Python 3, NumPy, Biopython and MAFFT (available via conda-forge/bioconda or WSL). Ensure mafft is on PATH.
 ```sh
