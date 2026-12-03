@@ -1,0 +1,53 @@
+name: Biological Time Machine — published supplement inventory
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/biological-time-machine-supplements.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - name: Identify original study supplements and their table structure
+        run: |
+          mkdir -p /tmp/atlas-supplements
+          cd /tmp/atlas-supplements
+          python - <<'PY'
+          import io, json, hashlib, zipfile
+          from urllib.request import urlopen, Request
+          from pathlib import Path
+          from openpyxl import load_workbook
+          for pmc in ['PMC13037871','PMC13345965']:
+              url='https://www.ebi.ac.uk/europepmc/webservices/rest/'+pmc+'/supplementaryFiles'
+              try:
+                  with urlopen(Request(url,headers={'User-Agent':'ProjectAtlas research inventory'}),timeout=60) as response:
+                      data=response.read(100_000_001)
+                  if len(data)>100_000_000: raise ValueError('archive exceeds cap')
+                  z=zipfile.ZipFile(io.BytesIO(data))
+                  out={'pmc':pmc,'source':url,'archive_sha256':hashlib.sha256(data).hexdigest(),'files':[]}
+                  for item in z.infolist():
+                      f={'name':item.filename,'bytes':item.file_size}
+                      if item.filename.lower().endswith('.xlsx') and item.file_size<20_000_000:
+                          b=z.read(item)
+                          w=load_workbook(io.BytesIO(b),read_only=True,data_only=True)
+                          f['sha256']=hashlib.sha256(b).hexdigest()
+                          f['sheets']=[{'name':s.title,'rows':s.max_row,'columns':s.max_column,'first_rows':[[str(v)[:200] if v is not None else None for v in row] for row in s.iter_rows(min_row=1,max_row=3,max_col=min(s.max_column or 1,30),values_only=True)]} for s in w]
+                          w.close()
+                      out['files'].append(f)
+                  Path(pmc+'.json').write_text(json.dumps(out,indent=2))
+                  print(json.dumps(out,indent=2))
+              except Exception as e:
+                  print('SUPPLEMENT ACCESS BLOCKED',pmc,repr(e))
+                  Path(pmc+'.json').write_text(json.dumps({'pmc':pmc,'source':url,'error':str(e)},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: supplement-inventory
+          path: /tmp/atlas-supplements/*.json
