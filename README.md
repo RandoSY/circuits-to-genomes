@@ -52,6 +52,10 @@ Conceptual reading order **4 → 1 → 2 → 3** (origin, economy, continuity, i
 
 [Executed instruction-level pilot v0.1](research/pdp8-information-lab/v0.1/README.md) · [reproducible Python source](research/pdp8-information-lab/v0.1/lab.py). Paper 1 companion: 420 fault-free comparisons, 16,272 modeled pre-execution bit flips; at 32 outputs sharing reduces instruction words from 385 to 141 but increases modeled memory cycles from 641 to 897. Fault outcomes depend on endpoint and scope. Restricted CPU model, not hardware or biological evidence; independent emulator replication and biological provenance audit pending. Existing manuscripts unchanged.
 
+## NEW — Paper 1 empirical refocus and Conserved Gene Laboratory v0.3 (3 December 2026)
+
+[Research protocol and educational exercise](research/conserved-gene-lab/v0.3/) · [Inventory reporting script](research/conserved-gene-lab/v0.3/inventory.py) · [Paper 1 prospective addendum](papers/01-architectural-economy/EMPIRICAL_REFOCUS_2026-12-03.md) · [Atlas exhibit](https://randosy.github.io/project-atlas/atlas/conserved-gene-lab/). The v0.2 CPU/CUDA screening source and v15 manuscript are preserved. Full biological analysis, exact-alignment CUDA and hardware speedup remain unverified.
+
 ## Conserved Gene Laboratory — 2 December 2026
 
 [From Bacteria to Humans: Python and CUDA v0.2](research/conserved-gene-lab/v0.2/README.md) · [ordinary Python](research/conserved-gene-lab/v0.2/cpu.py) · [CUDA Python](research/conserved-gene-lab/v0.2/gpu.py) · [independent BLASTP validation](research/conserved-gene-lab/v0.2/validate.py). Companion study of protein-sequence similarity and computational architecture: 90,940,918 potential comparisons in the EBI 2025_04 dataset. CPU/simulator equivalence tested on synthetic inputs, including 240 independent set-based pair scores; real reference-data analysis, BLASTP and hardware verification pending. No manuscripts changed and no biological findings claimed.
