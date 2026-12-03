@@ -7,6 +7,21 @@ Randall S. Young, Ed.S. · Independent Researcher, Indiana, USA · [ORCID 0009-0
 Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working research portfolio, established 25 November 2026. Manuscripts are not peer reviewed.
 
 
+## CURRENT — coordinated four-paper release (2 December 2026)
+
+**[Start here: four-paper research map](docs/FOUR_PAPER_RESEARCH_MAP.md) · [Public Atlas research hub](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/)**
+
+Conceptual reading order **4 → 1 → 2 → 3** (origin, economy, continuity, inquiry). The PDP-8 remains the historical starting point.
+
+| Paper | Current version | Read |
+|---|---|---|
+| 4 · Origin | v1.1.1 | [PDF](papers/04-architectural-bootstrap/preprint-v1.1.1/The_Architectural_Bootstrap_v1.1.1.pdf) · [Source](papers/04-architectural-bootstrap/preprint-v1.1.1/) |
+| 1 · Economy | v15 review source | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/01/) · [Full source](papers/01-architectural-economy/source-v15-coordinated/) |
+| 2 · Continuity | v0.2 developmental manuscript | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/02/) · [Markdown](papers/02-peroxide-management/manuscript-v0.2.md) |
+| 3 · Inquiry | v0.7 exploratory case study | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/03/) · [Markdown](papers/03-augmented-investigator/The_Augmented_Investigator_v0.7.md) |
+
+[Release notes](docs/COORDINATED_RELEASE_2026-12-02.md). Prior versions below are retained as historical records, not the current reading route. All numerical results remain unchanged; independent validation and the proposed kinetic/stochastic bridge remain outstanding. New PDFs of Papers 1–3 have not been built; do not confuse archived PDFs with current manuscripts.
+
 ## Explore Project Atlas
 
 [Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
@@ -19,13 +34,13 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [The Architectural Bootstrap: final editorial v1.1.1 PDF](papers/04-architectural-bootstrap/preprint-v1.1.1/The_Architectural_Bootstrap_v1.1.1.pdf) · [Editable source, illustrations, and reproducibility package](papers/04-architectural-bootstrap/preprint-v1.1.1/) · [Earlier v1.1 archive](papers/04-architectural-bootstrap/preprint-v1.1/) · [Superseded v1.0.1](papers/04-architectural-bootstrap/preprint-v1.0.1/) · [Public illustrated introduction](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/introduction/). Twelve-page outreach expansion, not peer reviewed. All original scientific results preserved and CPU reproduction rerun. The kinetic/stochastic bridge remains a proposed v2.0 investigation; independent validation and physical GPU testing remain outstanding.
 
-## Four-paper research program — start here
+## Historical research-program checkpoint
 
 **Conceptual reading order: 4 → 1 → 2 → 3.** Origin → Economy → Continuity → Inquiry. Original publication/discovery numbering remains unchanged.
 
 [The intellectual journey — metacognitive recovery guide](docs/RESEARCH_SEQUENCE.md) · [Paper 4: The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/) · [Working manuscript](papers/04-architectural-bootstrap/manuscript-v0.1.md). New separate track on pre-genomic self-assembly, autocatalysis, initiation, memory and inheritance. Preliminary CPU model; no demonstrated biological origin mechanism or physical GPU result. Earlier papers and Paper 1 v14 bridge remain intact.
 
-## Four-paper research program — START HERE
+## Earlier research-program checkpoint
 
 [Metacognitive research continuity map](docs/RESEARCH_CONTINUITY.md) · [Paper 4 — The Architectural Bootstrap v0.1](papers/04-architectural-bootstrap/v0.1/) · [Continuation protocol](papers/04-architectural-bootstrap/v0.1/CONTINUE.md). Paper 4 is a separate working manuscript on pre-genomic self-assembly, autocatalysis, initialization, inheritance and evolvability. [Chemical BIOS CUDA laboratory](research/chemical-bios/v0.1/) — exact source and baseline results. Initial 4,800-network CPU pilot is exploratory; GPU and chemical validation pending. Papers 1–3 remain intact.
 
@@ -41,7 +56,7 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [From Bacteria to Humans: Python and CUDA v0.2](research/conserved-gene-lab/v0.2/README.md) · [ordinary Python](research/conserved-gene-lab/v0.2/cpu.py) · [CUDA Python](research/conserved-gene-lab/v0.2/gpu.py) · [independent BLASTP validation](research/conserved-gene-lab/v0.2/validate.py). Companion study of protein-sequence similarity and computational architecture: 90,940,918 potential comparisons in the EBI 2025_04 dataset. CPU/simulator equivalence tested on synthetic inputs, including 240 independent set-based pair scores; real reference-data analysis, BLASTP and hardware verification pending. No manuscripts changed and no biological findings claimed.
 
-## Current resource links — 27 November 2026
+## Historical resource links — 27 November 2026
 
 Use this list to locate the current research tracks. The three additional review PDFs listed below exist as nonempty Git blobs; their contents and relationship to the documented manuscripts have not been independently verified. They are not asserted to supersede the documented editions.
 
