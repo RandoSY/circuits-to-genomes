@@ -46,11 +46,13 @@ def cpu(a,p):
 from functools import lru_cache
 @lru_cache(maxsize=1)
 def get_kernel():
+    global cuda, int32
     from numba import cuda, int32
     @cuda.jit
     def kernel(a,p,out):
         k=cuda.blockIdx.x; t=cuda.threadIdx.x
-        sm=cuda.shared.array(128,int32); sv=cuda.shared.array(128,int32)
+        sm=cuda.shared.array(128,int32)
+        sv=cuda.shared.array(128,int32)
         i=p[k,0]; j=p[k,1]; m=0; v=0
         for x in range(t,a.shape[1],128):
             b=a[i,x]; c=a[j,x]
@@ -110,7 +112,16 @@ def selftest(use_cuda):
     a=np.array([list(x) for x in [b'ACGTN-',b'ATGTAA',b'NCGT--']],dtype=np.uint8)
     p,c,r=run(a,use_cuda)
     np.testing.assert_array_equal(c,[[1,4],[0,3],[1,3]])
-    print('Self-test passed',r)
+    rng=np.random.default_rng(20261203)
+    a=rng.choice(np.array([65,67,71,84,78,45],np.uint8),(5,257))
+    p=pairs(len(a)); c=cpu(a,p)
+    ref=[]
+    for i,j in p:
+        good=[(x,y) for x,y in zip(a[i],a[j]) if x in (65,67,71,84) and y in (65,67,71,84)]
+        ref.append([sum(x!=y for x,y in good),len(good)])
+    np.testing.assert_array_equal(c,ref)
+    if use_cuda: np.testing.assert_array_equal(c,gpu(a,p))
+    print('Self-test passed: 3 known pairs and 10 seeded independent scalar comparisons',r)
 
 def bench(sizes,length,use_cuda):
     for n in sizes:
