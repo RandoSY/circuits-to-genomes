@@ -24,6 +24,10 @@ Conceptual reading order **4 → 1 → 2 → 3** (origin, economy, continuity, i
 
 [Release notes](docs/COORDINATED_RELEASE_2026-12-02.md). Prior versions below are retained as historical records, not the current reading route. All numerical results remain unchanged; independent validation and the proposed kinetic/stochastic bridge remain outstanding. New PDFs of Papers 1–3 have not been built; do not confuse archived PDFs with current manuscripts.
 
+## Biomathematical capstone — DNA: The Biological Time Machine (3 December 2026)
+
+[Research protocol and CPU/CUDA source](research/biological-time-machine/v0.1/) · [Atlas browser laboratory](https://randosy.github.io/project-atlas/atlas/biological-time-machine/). Ancient mitochondrial sequence comparison, neighbor-joining, population sampling and exact CPU/GPU distance verification. v0.1 educational release; real-data replication and physical CUDA timing pending. Companion investigation, not a new manuscript.
+
 ## Explore Project Atlas
 
 [Circuits to Genomes research exhibition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
