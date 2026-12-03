@@ -1,5 +1,7 @@
 # Manuscript archive
 
+**Current Paper 3:** [The Augmented Investigator v0.8 — focused rewrite](03-augmented-investigator/The_Augmented_Investigator_v0.8.md) · [v0.7 extended archive](03-augmented-investigator/The_Augmented_Investigator_v0.7.md).
+
 ## Paper 1 — FIM integrated source candidate (28 November 2026)
 
 [Full v11-based v13 FIM review source and build instructions](01-architectural-economy/source-v13-fim-draft/) · [Method and seed matrix](../research/functional-inheritance/v1.0/). Earlier manuscript items and versions remain intact; v12 reconciliation and PDF QA pending.

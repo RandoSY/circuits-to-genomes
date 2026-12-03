@@ -1,5 +1,7 @@
 # From Circuits to Genomes (C2G)
 
+**3 December 2026 update:** Paper 3 v0.8 is the current author-directed focused manuscript on human–AI coordination; v0.7 remains the extended historical evidence record. The rewrite makes no new empirical superiority claim. Earlier release notes below remain historical.
+
 **An interdisciplinary investigation of architectural economy, functional continuity, and AI-augmented scientific inquiry**
 
 Randall S. Young, Ed.S. · Independent Researcher, Indiana, USA · [ORCID 0009-0003-1657-0243](https://orcid.org/0009-0003-1657-0243)
@@ -18,7 +20,7 @@ Conceptual reading order **4 → 1 → 2 → 3** (origin, economy, continuity, i
 | 4 · Origin | v1.1.1 | [PDF](papers/04-architectural-bootstrap/preprint-v1.1.1/The_Architectural_Bootstrap_v1.1.1.pdf) · [Source](papers/04-architectural-bootstrap/preprint-v1.1.1/) |
 | 1 · Economy | v15 review source | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/01/) · [Full source](papers/01-architectural-economy/source-v15-coordinated/) |
 | 2 · Continuity | v0.2 developmental manuscript | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/02/) · [Markdown](papers/02-peroxide-management/manuscript-v0.2.md) |
-| 3 · Inquiry | v0.7 exploratory case study | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/03/) · [Markdown](papers/03-augmented-investigator/The_Augmented_Investigator_v0.7.md) |
+| 3 · Inquiry | v0.8 focused case study | [Atlas reading edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/papers/03/) · [Markdown](papers/03-augmented-investigator/The_Augmented_Investigator_v0.8.md) |
 
 [Release notes](docs/COORDINATED_RELEASE_2026-12-02.md). Prior versions below are retained as historical records, not the current reading route. All numerical results remain unchanged; independent validation and the proposed kinetic/stochastic bridge remain outstanding. New PDFs of Papers 1–3 have not been built; do not confuse archived PDFs with current manuscripts.
 
