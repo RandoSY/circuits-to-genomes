@@ -15,9 +15,9 @@ Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working resea
 
 [The Architecture Before the Genome: successor-investigator handoff](research/continuity/architecture_before_genome_handoff.md) — the full AI-readable charter, evidence baseline, hypotheses, evidence gates, 2026–2029 roadmap and first reproducibility experiment. The original Markdown is preserved byte-for-byte (SHA-256 `ebcfbd52bd00c976691b27bba5ae24ce9e7477bfa2b6ee059e228b9a1e0fe34a`). Proposed research plan, not a peer-reviewed scientific result. The original formatted PDF remains to be archived.
 
-## Paper 4 — v1.1 expanded illustrated working methodological pilot (2 December 2026)
+## Paper 4 — v1.1.1 expanded illustrated working methodological pilot (2 December 2026)
 
-[The Architectural Bootstrap: expanded v1.1 PDF](papers/04-architectural-bootstrap/preprint-v1.1/The_Architectural_Bootstrap_v1.1.pdf) · [Editable source, illustrations, and reproducibility package](papers/04-architectural-bootstrap/preprint-v1.1/) · [Superseded v1.0.1](papers/04-architectural-bootstrap/preprint-v1.0.1/) · [Public illustrated introduction](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/introduction/). Twelve-page outreach expansion, not peer reviewed. All original scientific results preserved and CPU reproduction rerun. The kinetic/stochastic bridge remains a proposed v2.0 investigation; independent validation and physical GPU testing remain outstanding.
+[The Architectural Bootstrap: final editorial v1.1.1 PDF](papers/04-architectural-bootstrap/preprint-v1.1.1/The_Architectural_Bootstrap_v1.1.1.pdf) · [Editable source, illustrations, and reproducibility package](papers/04-architectural-bootstrap/preprint-v1.1.1/) · [Earlier v1.1 archive](papers/04-architectural-bootstrap/preprint-v1.1/) · [Superseded v1.0.1](papers/04-architectural-bootstrap/preprint-v1.0.1/) · [Public illustrated introduction](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/introduction/). Twelve-page outreach expansion, not peer reviewed. All original scientific results preserved and CPU reproduction rerun. The kinetic/stochastic bridge remains a proposed v2.0 investigation; independent validation and physical GPU testing remain outstanding.
 
 ## Four-paper research program — start here
 
