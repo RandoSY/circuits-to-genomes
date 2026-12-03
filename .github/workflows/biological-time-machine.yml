@@ -1,0 +1,54 @@
+name: Biological Time Machine reproducibility
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/biological-time-machine/v0.1/**'
+      - '.github/workflows/biological-time-machine.yml'
+permissions:
+  contents: read
+jobs:
+  reference-panel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: research/biological-time-machine/v0.1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install analysis dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y mafft
+          python -m pip install numpy==1.26.4 biopython==1.84 numba==0.61.2
+      - name: Verify CPU and simulated CUDA
+        run: |
+          python lab.py selftest
+          NUMBA_ENABLE_CUDASIM=1 python lab.py selftest --cuda
+      - name: Retrieve and validate reference panel
+        run: python acquire_panel.py
+      - name: Align and analyze authentic sequences
+        run: |
+          mafft --version > mafft-version.txt 2>&1
+          mafft --auto --adjustdirectionaccurately raw.fa > aligned.fa
+          python lab.py analyze aligned.fa
+          python summarize_panel.py
+          sha256sum raw.fa aligned.fa manifest.json distances.csv results.json tree.nwk panel-summary.json > SHA256SUMS.txt
+          cat panel-summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: biological-time-machine-reference-panel
+          path: |
+            research/biological-time-machine/v0.1/*.fa
+            research/biological-time-machine/v0.1/manifest.json
+            research/biological-time-machine/v0.1/distances.csv
+            research/biological-time-machine/v0.1/results.json
+            research/biological-time-machine/v0.1/tree.nwk
+            research/biological-time-machine/v0.1/panel-summary.json
+            research/biological-time-machine/v0.1/SHA256SUMS.txt
+            research/biological-time-machine/v0.1/mafft-version.txt
+          if-no-files-found: warn
