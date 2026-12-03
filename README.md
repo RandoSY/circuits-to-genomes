@@ -54,6 +54,10 @@ Conceptual reading order **4 → 1 → 2 → 3** (origin, economy, continuity, i
 
 [Executed instruction-level pilot v0.1](research/pdp8-information-lab/v0.1/README.md) · [reproducible Python source](research/pdp8-information-lab/v0.1/lab.py). Paper 1 companion: 420 fault-free comparisons, 16,272 modeled pre-execution bit flips; at 32 outputs sharing reduces instruction words from 385 to 141 but increases modeled memory cycles from 641 to 897. Fault outcomes depend on endpoint and scope. Restricted CPU model, not hardware or biological evidence; independent emulator replication and biological provenance audit pending. Existing manuscripts unchanged.
 
+## NEW — Conserved Gene Laboratory v0.4: completed positive benchmark (3 December 2026)
+
+[Hypothesis, data, comparison and conclusion](research/conserved-gene-lab/v0.4/) · [Inventory CSV](research/conserved-gene-lab/v0.4/inventory.csv) · [Exact FASTA](research/conserved-gene-lab/v0.4/reference.fa) · [Raw alignment results](research/conserved-gene-lab/v0.4/results.json). Eleven selected metabolic protein pairs meet ≥55% identity and ≥80% coverage of each protein, while zero of 110 composition-shuffled controls do. All results are within 1.1 percentage points of the historical study. This is a retrospective method benchmark, not a proteome-wide prevalence estimate or evidence of HGT or GPU speedup.
+
 ## NEW — Paper 1 empirical refocus and Conserved Gene Laboratory v0.3 (3 December 2026)
 
 [Research protocol and educational exercise](research/conserved-gene-lab/v0.3/) · [Inventory reporting script](research/conserved-gene-lab/v0.3/inventory.py) · [Paper 1 prospective addendum](papers/01-architectural-economy/EMPIRICAL_REFOCUS_2026-12-03.md) · [Atlas exhibit](https://randosy.github.io/project-atlas/atlas/conserved-gene-lab/). The v0.2 CPU/CUDA screening source and v15 manuscript are preserved. Full biological analysis, exact-alignment CUDA and hardware speedup remain unverified.

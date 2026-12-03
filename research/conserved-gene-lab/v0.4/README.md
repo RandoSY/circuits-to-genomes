@@ -14,3 +14,6 @@ Executed Smith–Waterman with affine gaps, BLOSUM62, open -11 and extension -1.
 
 ## Conclusion
 The measured positive pairs demonstrate substantial sequence conservation in selected bacterial/human metabolic proteins under this method. This verifies a limited benchmark; it does not establish an unbiased conservation rate, selective enrichment, direct gene transfer, causal architectural principle, or GPU speedup. Full-proteome BLASTP with fixed provenance and gene-level mapping is a separate investigation. The earlier screening software does not calculate alignment identity. Prior reports remain archived. Independent software re-execution and expert review are still required.
+
+## Independent replay
+Install Biopython and run `python verify.py` in this directory. The script uses the saved FASTA and repeats the exact shuffle generator; it checks every optimal score and the pass/fail counts. Alternate optimal alignment paths may differ in identity or coverage. The replay script is provided for independent execution and has not yet been run on a physical Python installation in this session. The executed calculations in results.json used a separate JavaScript affine-gap dynamic-programming implementation with score reconstruction on every alignment.

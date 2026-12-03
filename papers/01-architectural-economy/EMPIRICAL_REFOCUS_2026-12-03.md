@@ -10,3 +10,6 @@ Architectural Economy will prioritize a reproducible bacterial–human comparati
 **Evidence gate:** no revised numerical conclusions, paper version or biological novelty claim before the full data run, controls, functional annotation and independent review. The new lab is a methods release, not a completed empirical paper. The exact-alignment CUDA implementation and physical benchmarking remain outstanding.
 
 [Protocol and reporting code](../../research/conserved-gene-lab/v0.3/) · [Preserved v15 manuscript](source-v15-coordinated/) · [Open task](https://github.com/RandoSY/circuits-to-genomes/issues/1)
+
+## Completed preliminary benchmark (3 December 2026)
+[Conserved Gene Laboratory v0.4](../../research/conserved-gene-lab/v0.4/) independently calculated the 11 fixed, literature-selected metabolic protein pairs on current UniProt records. All pass ≥55% local identity and ≥80% span coverage in both proteins; none of 110 composition-shuffled controls passes. This is a bounded positive-benchmark replication, not a population estimate or a new evolutionary finding. The prior v15 main manuscript remains unchanged; full independent proteome analysis, functional enrichment, CUDA performance and review remain outstanding.
