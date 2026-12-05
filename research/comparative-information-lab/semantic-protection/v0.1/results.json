@@ -1,0 +1,195 @@
+{
+  "source_code": "NCBI translation tables 1 and 2, ordinary internal codon meanings",
+  "source_hydropathy": "Kyte-Doolittle, Expasy ProtScale",
+  "seed": 20261205,
+  "N": 10000,
+  "primary": "standard code, squared hydropathy difference on directed nonsynonymous sense-to-sense edges, equal weighting",
+  "results": {
+    "standard": {
+      "totals": {
+        "same": 134,
+        "different": 392,
+        "stop": 23
+      },
+      "position": [
+        {
+          "same": 8,
+          "different": 166,
+          "stop": 9
+        },
+        {
+          "same": 0,
+          "different": 176,
+          "stop": 7
+        },
+        {
+          "same": 126,
+          "different": 50,
+          "stop": 7
+        }
+      ],
+      "degeneracyCounts": {
+        "A": 4,
+        "C": 2,
+        "D": 2,
+        "E": 2,
+        "F": 2,
+        "G": 4,
+        "H": 2,
+        "I": 3,
+        "K": 2,
+        "L": 6,
+        "M": 1,
+        "N": 2,
+        "P": 4,
+        "Q": 2,
+        "R": 6,
+        "S": 6,
+        "T": 4,
+        "V": 4,
+        "W": 1,
+        "Y": 2
+      },
+      "nonsynonymousEdges": 392,
+      "nulls": {
+        "all_class_labels": {
+          "squared": {
+            "observed": 12.60515306122449,
+            "nullMean": 17.880072724489747,
+            "nullMedian": 17.8334693877551,
+            "nullP05": 14.195765306122448,
+            "nullP95": 21.711275510204086,
+            "atOrBelow": 68,
+            "empiricalLowerTail": 0.006899310068993101,
+            "reductionVsMean": 0.29501667831811296
+          },
+          "absolute": {
+            "observed": 2.7239795918367355,
+            "nullMean": 3.465049183673472,
+            "nullMedian": 3.4704081632653057,
+            "nullP05": 3.0183673469387746,
+            "nullP95": 3.898469387755102,
+            "atOrBelow": 26,
+            "empiricalLowerTail": 0.0026997300269973002,
+            "reductionVsMean": 0.2138698623178248
+          }
+        },
+        "equal_degeneracy_only": {
+          "squared": {
+            "observed": 12.60515306122449,
+            "nullMean": 18.629295545918403,
+            "nullMedian": 18.798877551020407,
+            "nullP05": 15.898469387755103,
+            "nullP95": 20.80459183673469,
+            "atOrBelow": 0,
+            "empiricalLowerTail": 0.00009999000099990002,
+            "reductionVsMean": 0.32336931205183317
+          },
+          "absolute": {
+            "observed": 2.7239795918367355,
+            "nullMean": 3.531268928571434,
+            "nullMedian": 3.5500000000000003,
+            "nullP05": 3.1826530612244914,
+            "nullP95": 3.8163265306122462,
+            "atOrBelow": 1,
+            "empiricalLowerTail": 0.00019998000199980003,
+            "reductionVsMean": 0.2286116840897997
+          }
+        }
+      }
+    },
+    "vertebrate_mitochondrial": {
+      "totals": {
+        "same": 128,
+        "different": 380,
+        "stop": 32
+      },
+      "position": [
+        {
+          "same": 4,
+          "different": 164,
+          "stop": 12
+        },
+        {
+          "same": 0,
+          "different": 168,
+          "stop": 12
+        },
+        {
+          "same": 124,
+          "different": 48,
+          "stop": 8
+        }
+      ],
+      "degeneracyCounts": {
+        "A": 4,
+        "C": 2,
+        "D": 2,
+        "E": 2,
+        "F": 2,
+        "G": 4,
+        "H": 2,
+        "I": 2,
+        "K": 2,
+        "L": 6,
+        "M": 2,
+        "N": 2,
+        "P": 4,
+        "Q": 2,
+        "R": 4,
+        "S": 6,
+        "T": 4,
+        "V": 4,
+        "W": 2,
+        "Y": 2
+      },
+      "nonsynonymousEdges": 380,
+      "nulls": {
+        "all_class_labels": {
+          "squared": {
+            "observed": 11.774421052631576,
+            "nullMean": 17.870571978947346,
+            "nullMedian": 17.878842105263153,
+            "nullP05": 14.318315789473685,
+            "nullP95": 21.434736842105266,
+            "atOrBelow": 11,
+            "empiricalLowerTail": 0.0011998800119988001,
+            "reductionVsMean": 0.3411279131690591
+          },
+          "absolute": {
+            "observed": 2.6347368421052635,
+            "nullMean": 3.4640349473684173,
+            "nullMedian": 3.469473684210526,
+            "nullP05": 3.018947368421052,
+            "nullP95": 3.8863157894736835,
+            "atOrBelow": 6,
+            "empiricalLowerTail": 0.0006999300069993001,
+            "reductionVsMean": 0.23940234953263417
+          }
+        },
+        "equal_degeneracy_only": {
+          "squared": {
+            "observed": 11.774421052631576,
+            "nullMean": 17.801129389473612,
+            "nullMedian": 17.892842105263153,
+            "nullP05": 14.732842105263154,
+            "nullP95": 20.512842105263157,
+            "atOrBelow": 7,
+            "empiricalLowerTail": 0.0007999200079992001,
+            "reductionVsMean": 0.3385576389555275
+          },
+          "absolute": {
+            "observed": 2.6347368421052635,
+            "nullMean": 3.470180421052612,
+            "nullMedian": 3.4810526315789474,
+            "nullP05": 3.076842105263157,
+            "nullP95": 3.825263157894738,
+            "atOrBelow": 2,
+            "empiricalLowerTail": 0.00029997000299970003,
+            "reductionVsMean": 0.24074932066325616
+          }
+        }
+      }
+    }
+  }
+}
