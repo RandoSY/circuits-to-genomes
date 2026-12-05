@@ -1,0 +1,431 @@
+{
+  "accession": "NC_012920.1",
+  "genes": [
+    {
+      "gene": "ND1",
+      "location": "3307..4262",
+      "terminal": "TA",
+      "length": 956,
+      "partial": true,
+      "rates": [
+        {
+          "n": 318,
+          "h": 148,
+          "rate": 0.46540880503144655
+        },
+        {
+          "n": 317,
+          "h": 81,
+          "rate": 0.2555205047318612
+        },
+        {
+          "n": 317,
+          "h": 75,
+          "rate": 0.23659305993690852
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "ND2",
+      "location": "4470..5511",
+      "terminal": "T",
+      "length": 1042,
+      "partial": true,
+      "rates": [
+        {
+          "n": 347,
+          "h": 144,
+          "rate": 0.414985590778098
+        },
+        {
+          "n": 346,
+          "h": 78,
+          "rate": 0.2254335260115607
+        },
+        {
+          "n": 346,
+          "h": 93,
+          "rate": 0.26878612716763006
+        }
+      ],
+      "checksum": [
+        1,
+        1
+      ]
+    },
+    {
+      "gene": "COX1",
+      "location": "5904..7445",
+      "terminal": "AGA",
+      "length": 1542,
+      "partial": false,
+      "rates": [
+        {
+          "n": 513,
+          "h": 228,
+          "rate": 0.4444444444444444
+        },
+        {
+          "n": 512,
+          "h": 143,
+          "rate": 0.279296875
+        },
+        {
+          "n": 512,
+          "h": 114,
+          "rate": 0.22265625
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "COX2",
+      "location": "7586..8269",
+      "terminal": "TAG",
+      "length": 684,
+      "partial": false,
+      "rates": [
+        {
+          "n": 227,
+          "h": 108,
+          "rate": 0.47577092511013214
+        },
+        {
+          "n": 226,
+          "h": 47,
+          "rate": 0.2079646017699115
+        },
+        {
+          "n": 226,
+          "h": 57,
+          "rate": 0.252212389380531
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "ATP8",
+      "location": "8366..8572",
+      "terminal": "TAG",
+      "length": 207,
+      "partial": false,
+      "rates": [
+        {
+          "n": 68,
+          "h": 18,
+          "rate": 0.2647058823529412
+        },
+        {
+          "n": 67,
+          "h": 18,
+          "rate": 0.26865671641791045
+        },
+        {
+          "n": 67,
+          "h": 27,
+          "rate": 0.40298507462686567
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "ATP6",
+      "location": "8527..9207",
+      "terminal": "TAA",
+      "length": 681,
+      "partial": false,
+      "rates": [
+        {
+          "n": 226,
+          "h": 100,
+          "rate": 0.4424778761061947
+        },
+        {
+          "n": 225,
+          "h": 55,
+          "rate": 0.24444444444444444
+        },
+        {
+          "n": 225,
+          "h": 57,
+          "rate": 0.25333333333333335
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "COX3",
+      "location": "9207..9990",
+      "terminal": "T",
+      "length": 784,
+      "partial": true,
+      "rates": [
+        {
+          "n": 261,
+          "h": 103,
+          "rate": 0.3946360153256705
+        },
+        {
+          "n": 260,
+          "h": 72,
+          "rate": 0.27692307692307694
+        },
+        {
+          "n": 260,
+          "h": 66,
+          "rate": 0.25384615384615383
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "ND3",
+      "location": "10059..10404",
+      "terminal": "T",
+      "length": 346,
+      "partial": true,
+      "rates": [
+        {
+          "n": 115,
+          "h": 51,
+          "rate": 0.4434782608695652
+        },
+        {
+          "n": 114,
+          "h": 19,
+          "rate": 0.16666666666666666
+        },
+        {
+          "n": 114,
+          "h": 30,
+          "rate": 0.2631578947368421
+        }
+      ],
+      "checksum": [
+        1,
+        0
+      ]
+    },
+    {
+      "gene": "ND4L",
+      "location": "10470..10766",
+      "terminal": "TAA",
+      "length": 297,
+      "partial": false,
+      "rates": [
+        {
+          "n": 98,
+          "h": 40,
+          "rate": 0.40816326530612246
+        },
+        {
+          "n": 97,
+          "h": 21,
+          "rate": 0.21649484536082475
+        },
+        {
+          "n": 97,
+          "h": 21,
+          "rate": 0.21649484536082475
+        }
+      ],
+      "checksum": [
+        0,
+        1
+      ]
+    },
+    {
+      "gene": "ND4",
+      "location": "10760..12137",
+      "terminal": "T",
+      "length": 1378,
+      "partial": true,
+      "rates": [
+        {
+          "n": 459,
+          "h": 183,
+          "rate": 0.39869281045751637
+        },
+        {
+          "n": 458,
+          "h": 115,
+          "rate": 0.25109170305676853
+        },
+        {
+          "n": 458,
+          "h": 112,
+          "rate": 0.2445414847161572
+        }
+      ],
+      "checksum": [
+        0,
+        1
+      ]
+    },
+    {
+      "gene": "ND5",
+      "location": "12337..14148",
+      "terminal": "TAA",
+      "length": 1812,
+      "partial": false,
+      "rates": [
+        {
+          "n": 603,
+          "h": 270,
+          "rate": 0.44776119402985076
+        },
+        {
+          "n": 602,
+          "h": 145,
+          "rate": 0.24086378737541528
+        },
+        {
+          "n": 602,
+          "h": 135,
+          "rate": 0.22425249169435216
+        }
+      ],
+      "checksum": [
+        1,
+        1
+      ]
+    },
+    {
+      "gene": "ND6",
+      "location": "complement(14149..14673)",
+      "terminal": "AGG",
+      "length": 525,
+      "partial": false,
+      "rates": [
+        {
+          "n": 174,
+          "h": 61,
+          "rate": 0.3505747126436782
+        },
+        {
+          "n": 173,
+          "h": 38,
+          "rate": 0.21965317919075145
+        },
+        {
+          "n": 173,
+          "h": 60,
+          "rate": 0.3468208092485549
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    },
+    {
+      "gene": "CYTB",
+      "location": "14747..15887",
+      "terminal": "T",
+      "length": 1141,
+      "partial": true,
+      "rates": [
+        {
+          "n": 380,
+          "h": 171,
+          "rate": 0.45
+        },
+        {
+          "n": 379,
+          "h": 91,
+          "rate": 0.24010554089709762
+        },
+        {
+          "n": 379,
+          "h": 97,
+          "rate": 0.2559366754617414
+        }
+      ],
+      "checksum": [
+        0,
+        0
+      ]
+    }
+  ],
+  "observed": {
+    "frameRates": [
+      0.42887305357614147,
+      0.2444385593220339,
+      0.25
+    ],
+    "meanGeneMargin": 0.14135974508093965,
+    "frameWins": 12,
+    "sum4": 3,
+    "xor": 4
+  },
+  "controls": {
+    "meanGeneMargin": {
+      "mean": 0.13620386336880158,
+      "q025": 0.12773511264609072,
+      "q975": 0.1451328967307546,
+      "upperTail": 0.126
+    },
+    "frameWins": {
+      "mean": 11.5995995995996,
+      "q025": 11,
+      "q975": 12,
+      "upperTail": 0.6
+    },
+    "sum4": {
+      "mean": 2.2082082082082084,
+      "q025": 1,
+      "q975": 4,
+      "upperTail": 0.357
+    },
+    "xor": {
+      "mean": 4,
+      "q025": 4,
+      "q975": 4,
+      "upperTail": 1
+    }
+  },
+  "replicates": 999,
+  "seed": 20261205,
+  "codeSet": [
+    "AAC",
+    "AAT",
+    "ACC",
+    "ATC",
+    "ATT",
+    "CAG",
+    "CTC",
+    "CTG",
+    "GAA",
+    "GAC",
+    "GAG",
+    "GAT",
+    "GCC",
+    "GGC",
+    "GGT",
+    "GTA",
+    "GTC",
+    "GTT",
+    "TAC",
+    "TTC"
+  ],
+  "scope": "Single genome; overlapping genes and shared lineage, conditional descriptive tests only; sense codons exclude annotated terminal stop or partial stop."
+}

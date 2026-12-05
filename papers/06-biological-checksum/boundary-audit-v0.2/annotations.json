@@ -1,0 +1,67 @@
+[
+  {
+    "location": "3307..4262",
+    "gene": "ND1",
+    "partial": true
+  },
+  {
+    "location": "4470..5511",
+    "gene": "ND2",
+    "partial": true
+  },
+  {
+    "location": "5904..7445",
+    "gene": "COX1",
+    "partial": false
+  },
+  {
+    "location": "7586..8269",
+    "gene": "COX2",
+    "partial": false
+  },
+  {
+    "location": "8366..8572",
+    "gene": "ATP8",
+    "partial": false
+  },
+  {
+    "location": "8527..9207",
+    "gene": "ATP6",
+    "partial": false
+  },
+  {
+    "location": "9207..9990",
+    "gene": "COX3",
+    "partial": true
+  },
+  {
+    "location": "10059..10404",
+    "gene": "ND3",
+    "partial": true
+  },
+  {
+    "location": "10470..10766",
+    "gene": "ND4L",
+    "partial": false
+  },
+  {
+    "location": "10760..12137",
+    "gene": "ND4",
+    "partial": true
+  },
+  {
+    "location": "12337..14148",
+    "gene": "ND5",
+    "partial": false
+  },
+  {
+    "location": "complement(14149..14673)",
+    "gene": "ND6",
+    "partial": false
+  },
+  {
+    "location": "14747..15887",
+    "gene": "CYTB",
+    "partial": true
+  }
+]
