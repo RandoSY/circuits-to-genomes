@@ -1,0 +1,200 @@
+{
+  "urtecho3c": {
+    "blob": "a0f0a51439df5cfd757b7cf39a869ecc6b3f0d14",
+    "raw": 10898,
+    "unique": 9410,
+    "discovery": 7528,
+    "holdout": 1882,
+    "top": [
+      {
+        "word": "AAAGTA",
+        "n": 5357,
+        "prevalence": 0.7116099893730075,
+        "shufflePrevalence": 0.04343783209351754,
+        "score": 0.6681721572794899,
+        "holdoutPrevalence": 0.7056323060573858,
+        "holdoutShufflePrevalence": 0.04357066950053135
+      },
+      {
+        "word": "GAAAAT",
+        "n": 5057,
+        "prevalence": 0.671758767268863,
+        "shufflePrevalence": 0.04144527098831031,
+        "score": 0.6303134962805526,
+        "holdoutPrevalence": 0.6758767268862912,
+        "holdoutShufflePrevalence": 0.05100956429330499
+      },
+      {
+        "word": "TTTTTC",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.026965993623804464,
+        "score": 0.6190223166843783,
+        "holdoutPrevalence": 0.6439957492029755,
+        "holdoutShufflePrevalence": 0.03400637619553666
+      },
+      {
+        "word": "CAAAAG",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.027497343251859725,
+        "score": 0.6184909670563231,
+        "holdoutPrevalence": 0.6439957492029755,
+        "holdoutShufflePrevalence": 0.026567481402763018
+      },
+      {
+        "word": "ATTTTT",
+        "n": 4986,
+        "prevalence": 0.6623273113708821,
+        "shufflePrevalence": 0.046360255047821465,
+        "score": 0.6159670563230606,
+        "holdoutPrevalence": 0.6636556854410202,
+        "holdoutShufflePrevalence": 0.04994686503719448
+      },
+      {
+        "word": "TTTCAA",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.030951115834218917,
+        "score": 0.6150371944739639,
+        "holdoutPrevalence": 0.6439957492029755,
+        "holdoutShufflePrevalence": 0.03506907545164718
+      },
+      {
+        "word": "TTTTCA",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.032412327311370885,
+        "score": 0.6135759829968119,
+        "holdoutPrevalence": 0.6439957492029755,
+        "holdoutShufflePrevalence": 0.02975557917109458
+      },
+      {
+        "word": "TTCAAA",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.03746014877789586,
+        "score": 0.6085281615302869,
+        "holdoutPrevalence": 0.6439957492029755,
+        "holdoutShufflePrevalence": 0.039319872476089264
+      },
+      {
+        "word": "TCAAAA",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.0422422954303932,
+        "score": 0.6037460148777896,
+        "holdoutPrevalence": 0.6439957492029755,
+        "holdoutShufflePrevalence": 0.03028692879914984
+      },
+      {
+        "word": "AAAAGT",
+        "n": 4863,
+        "prevalence": 0.6459883103081828,
+        "shufflePrevalence": 0.04622741764080765,
+        "score": 0.5997608926673751,
+        "holdoutPrevalence": 0.6434643995749203,
+        "holdoutShufflePrevalence": 0.035600425079702444
+      }
+    ]
+  },
+  "hossain3d": {
+    "blob": "4b50a42e27322bcc57b66a3c8a65b0102dd66e67",
+    "raw": 4350,
+    "unique": 4350,
+    "discovery": 3480,
+    "holdout": 870,
+    "top": [
+      {
+        "word": "TTGACA",
+        "n": 1441,
+        "prevalence": 0.41408045977011493,
+        "shufflePrevalence": 0.019827586206896553,
+        "score": 0.39425287356321836,
+        "holdoutPrevalence": 0.40804597701149425,
+        "holdoutShufflePrevalence": 0.01839080459770115
+      },
+      {
+        "word": "TATAAT",
+        "n": 1288,
+        "prevalence": 0.3701149425287356,
+        "shufflePrevalence": 0.01896551724137931,
+        "score": 0.3511494252873563,
+        "holdoutPrevalence": 0.3586206896551724,
+        "holdoutShufflePrevalence": 0.01839080459770115
+      },
+      {
+        "word": "GATCCC",
+        "n": 850,
+        "prevalence": 0.2442528735632184,
+        "shufflePrevalence": 0.019827586206896553,
+        "score": 0.22442528735632183,
+        "holdoutPrevalence": 0.24482758620689654,
+        "holdoutShufflePrevalence": 0.011494252873563218
+      },
+      {
+        "word": "GATCCG",
+        "n": 847,
+        "prevalence": 0.24339080459770115,
+        "shufflePrevalence": 0.022413793103448276,
+        "score": 0.22097701149425286,
+        "holdoutPrevalence": 0.2540229885057471,
+        "holdoutShufflePrevalence": 0.026436781609195402
+      },
+      {
+        "word": "GATCCA",
+        "n": 814,
+        "prevalence": 0.23390804597701148,
+        "shufflePrevalence": 0.01867816091954023,
+        "score": 0.21522988505747126,
+        "holdoutPrevalence": 0.2413793103448276,
+        "holdoutShufflePrevalence": 0.026436781609195402
+      },
+      {
+        "word": "GATCCT",
+        "n": 811,
+        "prevalence": 0.23304597701149427,
+        "shufflePrevalence": 0.01896551724137931,
+        "score": 0.21408045977011494,
+        "holdoutPrevalence": 0.23103448275862068,
+        "holdoutShufflePrevalence": 0.022988505747126436
+      },
+      {
+        "word": "ATAATG",
+        "n": 425,
+        "prevalence": 0.1221264367816092,
+        "shufflePrevalence": 0.017241379310344827,
+        "score": 0.10488505747126436,
+        "holdoutPrevalence": 0.12873563218390804,
+        "holdoutShufflePrevalence": 0.017241379310344827
+      },
+      {
+        "word": "ATAATC",
+        "n": 440,
+        "prevalence": 0.12643678160919541,
+        "shufflePrevalence": 0.021839080459770115,
+        "score": 0.10459770114942529,
+        "holdoutPrevalence": 0.11494252873563218,
+        "holdoutShufflePrevalence": 0.01954022988505747
+      },
+      {
+        "word": "TGACAG",
+        "n": 404,
+        "prevalence": 0.11609195402298851,
+        "shufflePrevalence": 0.014367816091954023,
+        "score": 0.10172413793103448,
+        "holdoutPrevalence": 0.12183908045977011,
+        "holdoutShufflePrevalence": 0.017241379310344827
+      },
+      {
+        "word": "GTTGAC",
+        "n": 403,
+        "prevalence": 0.11580459770114943,
+        "shufflePrevalence": 0.015804597701149427,
+        "score": 0.1,
+        "holdoutPrevalence": 0.12528735632183907,
+        "holdoutShufflePrevalence": 0.021839080459770115
+      }
+    ]
+  }
+}
