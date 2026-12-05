@@ -1,8 +1,12 @@
-# C2G Master Curriculum v1.0
+# C2G Master Curriculum v1.1
 **Experience before equation · Research before accumulation**
 26 November 2026 | Self-paced, zero required purchase cost | Windows PC / Python 3
 
-## START HERE
+## Current coordinated capstone — 5 December 2026
+
+Start with the [illustrated six-chapter reader's edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/readers-edition/), then use the [technical monograph](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/monograph/) and [Handbook v2.11, Section 14](https://randosy.github.io/project-atlas/atlas/handbook/#s14). The conceptual sequence is origination, organization, continuity, integrity, discovery and human–AI synthesis. For a reproducible starting experiment, use the [conserved-gene laboratory](https://randosy.github.io/project-atlas/atlas/conserved-gene-lab/). Compare its measured result with the limited negative checksum tests and published physical mismatch discrimination in chapter 4. Explain one result, one limit, and a new testable question. Keep the original eight-unit study plan below as an optional foundation; its paper-version labels are historical, not the current release inventory. See [current manuscript inventory](PUBLICATION_STATUS.md).
+
+## Original 24-session foundation (historical v1.0 plan)
 Purpose: gain enough understanding to direct and critically evaluate the three C2G papers, not to become a specialist in every discipline. Keep the PDP-8 observation central. The H100 is a complementary example of complexity management, not a compatible PDP-8 descendant. Information theory and biological intelligence are supporting or prospective inquiries, not reasons to reopen Paper 1.
 
 **Required route: 24 sessions, 25 minutes each (10 hours of planned study).** Three sessions per week gives eight weeks; repeat any session as needed. Setup, optional reading and difficult exercises may take longer. Each session: 5 minutes experience/observation, 10 minutes selected reading or figure, 7 minutes working example, 3 minutes explain in your own words. Stop at one useful question. No exam, deadline or hardware purchase. Python exercises use standard library; existing C2G labs may require NumPy. Never treat a toy example as biological evidence.

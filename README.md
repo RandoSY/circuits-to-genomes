@@ -9,7 +9,26 @@ Randall S. Young, Ed.S. · Independent Researcher, Indiana, USA · [ORCID 0009-0
 Part of [Project ATLAS](https://github.com/RandoSY/project-atlas). Working research portfolio, established 25 November 2026. Manuscripts are not peer reviewed.
 
 
-## CURRENT — coordinated four-paper release (2 December 2026)
+## CURRENT — six-chapter coordinated monograph (5 December 2026)
+
+**[Start with the illustrated reader's edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/readers-edition/) · [Complete technical monograph](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/monograph/) · [Reading order](docs/MONOGRAPH_READING_ORDER.md)**
+
+The conceptual reading order is **4 → 1 → 2 → 6 → 5 → 3**. Original archival paper identifiers are unchanged. The augmented investigator is the concluding synthesis. The PDP-8 remains the historical point of departure.
+
+| Chapter | Archival paper | Current manuscript |
+|---:|---:|---|
+| 1 · Origination | 4 | [Architectural Bootstrap v1.1.1](papers/04-architectural-bootstrap/preprint-v1.1.1/manuscript.md) |
+| 2 · Organization | 1 | [Architectural Economy v15](papers/01-architectural-economy/source-v15-coordinated/) |
+| 3 · Continuity | 2 | [Functional Continuity v0.2](papers/02-peroxide-management/manuscript-v0.2.md) |
+| 4 · Integrity | 6 | [Architectures of Information Integrity v0.3](papers/06-biological-checksum/manuscript-v0.3.md) |
+| 5 · Discovery | 5 | [Artificial Perception v0.1](papers/05-artificial-perception/v0.1/manuscript.md) |
+| 6 · Synthesis | 3 | [The Augmented Investigator v0.8](papers/03-augmented-investigator/The_Augmented_Investigator_v0.8.md) |
+
+The integrity chapter preserves the two negative checksum pilots and incorporates published nonenzymatic mismatch-stalling research; the [physical-integrity addendum](papers/06-biological-checksum/physical-integrity-v0.1/README.md) distinguishes discrimination from actual repair. No general genomic checksum or new biological mechanism has been demonstrated. The independent primate-enhancer study remains a companion. Working manuscripts, not peer reviewed; the reader's and technical editions are browser publications, not newly validated typeset research PDFs.
+
+[Atlas Handbook v2.11, Section 14](https://randosy.github.io/project-atlas/atlas/handbook/#s14) links the six chapters to the existing curriculum and preserves the separate DNA Time Machine exercise.
+
+## Historical — coordinated four-paper release (2 December 2026)
 
 **[Start here: four-paper research map](docs/FOUR_PAPER_RESEARCH_MAP.md) · [Public Atlas research hub](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/)**
 
@@ -75,7 +94,7 @@ Conceptual reading order **4 → 1 → 2 → 3** (origin, economy, continuity, i
 Use this list to locate the current research tracks. The three additional review PDFs listed below exist as nonempty Git blobs; their contents and relationship to the documented manuscripts have not been independently verified. They are not asserted to supersede the documented editions.
 
 - **Paper 1:** [v12 review PDF (unverified review artifact)](papers/01-architectural-economy/Architectural_Economy_v12_review.pdf) · [documented v11 PDF](papers/01-architectural-economy/Architectural_Economy_v11.pdf) · [v11 source](papers/01-architectural-economy/source-v11/).
-- **Paper 2 (current):** [Peroxide management v0.1 manuscript](papers/02-peroxide-management/manuscript-v0.1.md) · [protocol](papers/02-peroxide-management/PROTOCOL.md) · [system results](papers/02-peroxide-management/SYSTEM_RESULTS.json) · [preservation ledger](papers/02-peroxide-management/PRESERVATION.md). No PDF of the new Paper 2 exists in this tree.
+- **Paper 2 (historical):** [Peroxide management v0.1 manuscript](papers/02-peroxide-management/manuscript-v0.1.md) · [protocol](papers/02-peroxide-management/PROTOCOL.md) · [system results](papers/02-peroxide-management/SYSTEM_RESULTS.json) · [preservation ledger](papers/02-peroxide-management/PRESERVATION.md). No PDF of the new Paper 2 exists in this tree.
 - **Paper 3:** [v0.6 Markdown](papers/03-augmented-investigator/The_Augmented_Investigator_v0.6.md) · [v0.6 review PDF (unverified review artifact)](papers/03-augmented-investigator/The_Augmented_Investigator_v0.6_review.pdf) · [v0.5 verified historical PDF](papers/03-augmented-investigator/The_Augmented_Investigator_v0.5.pdf).
 - **Independent primate enhancer companion:** [v1.3 review PDF (unverified review artifact)](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.3_review.pdf) · [documented v1.2 PDF](papers/02-primate-enhancer-fem/Primate_Enhancer_FEM_v1.2.pdf) · [all versions](papers/02-primate-enhancer-fem/).
 - **Open Lab:** [live exhibit](https://randosy.github.io/project-atlas/atlas/catalase-fem/open-lab/) · [versioned release package and checksums](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/releases/catalase-open-lab/v1.1) · [website source](https://github.com/RandoSY/project-atlas/tree/atlas-web-preview/web/atlas/catalase-fem).

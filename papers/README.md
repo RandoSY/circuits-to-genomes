@@ -1,5 +1,26 @@
 # Manuscript archive
 
+## CURRENT — six-chapter coordinated monograph (5 December 2026)
+
+**[Start with the illustrated reader's edition](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/readers-edition/) · [Complete technical monograph](https://randosy.github.io/project-atlas/atlas/circuits-to-genomes/monograph/) · [Reading order](../docs/MONOGRAPH_READING_ORDER.md)**
+
+The conceptual reading order is **4 → 1 → 2 → 6 → 5 → 3**. Original archival paper identifiers are unchanged. The augmented investigator is the concluding synthesis. The PDP-8 remains the historical point of departure.
+
+| Chapter | Archival paper | Current manuscript |
+|---:|---:|---|
+| 1 · Origination | 4 | [Architectural Bootstrap v1.1.1](04-architectural-bootstrap/preprint-v1.1.1/manuscript.md) |
+| 2 · Organization | 1 | [Architectural Economy v15](01-architectural-economy/source-v15-coordinated/) |
+| 3 · Continuity | 2 | [Functional Continuity v0.2](02-peroxide-management/manuscript-v0.2.md) |
+| 4 · Integrity | 6 | [Architectures of Information Integrity v0.3](06-biological-checksum/manuscript-v0.3.md) |
+| 5 · Discovery | 5 | [Artificial Perception v0.1](05-artificial-perception/v0.1/manuscript.md) |
+| 6 · Synthesis | 3 | [The Augmented Investigator v0.8](03-augmented-investigator/The_Augmented_Investigator_v0.8.md) |
+
+The integrity chapter preserves the two negative checksum pilots and incorporates published nonenzymatic mismatch-stalling research; the [physical-integrity addendum](06-biological-checksum/physical-integrity-v0.1/README.md) distinguishes discrimination from actual repair. No general genomic checksum or new biological mechanism has been demonstrated. The independent primate-enhancer study remains a companion. Working manuscripts, not peer reviewed; the reader's and technical editions are browser publications, not newly validated typeset research PDFs.
+
+[Atlas Handbook v2.11, Section 14](https://randosy.github.io/project-atlas/atlas/handbook/#s14) links the six chapters to the existing curriculum and preserves the separate DNA Time Machine exercise.
+
+## Historical manuscript editions
+
 **Current Paper 3:** [The Augmented Investigator v0.8 — focused rewrite](03-augmented-investigator/The_Augmented_Investigator_v0.8.md) · [v0.7 extended archive](03-augmented-investigator/The_Augmented_Investigator_v0.7.md).
 
 ## Paper 1 — FIM integrated source candidate (28 November 2026)
