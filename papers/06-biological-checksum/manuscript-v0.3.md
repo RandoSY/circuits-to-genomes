@@ -44,8 +44,8 @@ For each candidate integrity mechanism, record the input state, reference, measu
 
 ### References
 
-- Wilusz JE, Whipple JM, Phizicky EM, Sharp PA. tRNAs marked with CCACCA are targeted for degradation. Science (2011). https://doi.org/10.1126/science.1213671
-- Kuhn CD et al. On-enzyme refolding permits small RNA and tRNA surveillance by the CCA-adding enzyme. Cell (2015). https://doi.org/10.1016/j.cell.2015.01.005
+- Wilusz JE, Whipple JM, Phizicky EM, Sharp PA. tRNAs marked with CCACCA are targeted for degradation. Science (2011). https://pubmed.ncbi.nlm.nih.gov/22076379/
+- Kuhn CD et al. On-enzyme refolding permits small RNA and tRNA surveillance by the CCA-adding enzyme. Cell (2015). https://pubmed.ncbi.nlm.nih.gov/25640237/
 - Hopfield JJ. Kinetic proofreading. PNAS (1974). https://doi.org/10.1073/pnas.71.10.4135
 - Modrich P. Methyl-directed DNA mismatch repair in Escherichia coli. (1988). https://pubmed.ncbi.nlm.nih.gov/3280983/
 - Blum B, Bakalara N, Simpson L. A model for RNA editing in kinetoplastid mitochondria. Cell (1990). https://doi.org/10.1016/0092-8674(90)90735-W
@@ -58,3 +58,6 @@ For each candidate integrity mechanism, record the input state, reference, measu
 - NCBI GEO GSE33756: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33756
 
 Human investigator proposed the checksum inquiry and comparative direction; AI assisted literature retrieval, computation and drafting. No peer review, clinical validation or new molecular mechanism is claimed. Original pilot versions and negative results are retained.
+
+### Research addendum: physical integrity before encoded proofreading
+See [Physical integrity without a stored checksum](physical-integrity-v0.1/README.md). Published enzyme-free copying experiments report marked stalling after a mismatch; two 2026 theoretical studies investigate the emergence of error correction from physical dynamics and selection for speed. This connects the origination and integrity chapters without asserting new experimental discovery.
