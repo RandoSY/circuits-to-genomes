@@ -1,0 +1,70 @@
+{
+  "repo": "systemd/systemd",
+  "ref": "b1bc1f301ed7ed220666d658293e131e17f9f03c",
+  "files": [
+    {
+      "name": "systemd-firstboot.service",
+      "sha": "2defcef5fdb22c600f429e5f4fd63009c3657623"
+    },
+    {
+      "name": "systemd-firstboot@.service",
+      "sha": "6cad7cc4a0a87a78883b17a294c607c84f231249"
+    },
+    {
+      "name": "systemd-machine-id-commit.service",
+      "sha": "97b9186f3b05a8f6b22c65125c333334906b9f0d"
+    },
+    {
+      "name": "systemd-modules-load.service.in",
+      "sha": "ad262fa13ab1e752c5b5889f7e31a05107467f9a"
+    },
+    {
+      "name": "systemd-network-generator.service.in",
+      "sha": "df9f9c169779384001f0f495f4e11b9501219c08"
+    },
+    {
+      "name": "systemd-journal-flush.service",
+      "sha": "bd098e697b174d7939ac0a5f4243d93810e74075"
+    },
+    {
+      "name": "systemd-hwdb-update.service.in",
+      "sha": "4ba36d1fc6e05df12d7f84bc9cbeb4ae7b807357"
+    },
+    {
+      "name": "ldconfig.service",
+      "sha": "8199416b16242d957ee8e1766f68cf6d947ac2cf"
+    },
+    {
+      "name": "kmod-static-nodes.service",
+      "sha": "be3a4d0b2adf80d735dc3744fa1abd5dee5cd1cb"
+    },
+    {
+      "name": "systemd-fsck-root.service.in",
+      "sha": "22e86acadda29dcefae4abc0164690a9f827a292"
+    },
+    {
+      "name": "initrd-cleanup.service",
+      "sha": "a18b2dd105e59d4f4847cbd83d018d8cefa08e72"
+    },
+    {
+      "name": "initrd-switch-root.service",
+      "sha": "290ae72b619e14024775e504d6f4cbc25feb587b"
+    },
+    {
+      "name": "systemd-hostnamed.service.in",
+      "sha": "9bc58f4c13437b9536d09b049126e7f9c0d62554"
+    },
+    {
+      "name": "systemd-localed.service.in",
+      "sha": "4de89aa8ddd9563afc0611a0797d4e7008966fd2"
+    },
+    {
+      "name": "systemd-logind.service.in",
+      "sha": "1b241d49d5692c2988043e5293f75c1b07934566"
+    },
+    {
+      "name": "systemd-networkd.service.in",
+      "sha": "17e7425f28286d28bcd3106e0a4ff9e0f7b3f34a"
+    }
+  ]
+}
