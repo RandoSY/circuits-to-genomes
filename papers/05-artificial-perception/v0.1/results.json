@@ -1,0 +1,303 @@
+{
+  "version": "0.1",
+  "seed": 20261205,
+  "behavior": {
+    "models": 16,
+    "functions": 8,
+    "discoveryInputs": 64,
+    "heldOutInputs": 192,
+    "correctNearest": 16,
+    "exactHeldOut": 16,
+    "heldOutComparisons": 3072,
+    "histogramHits": 10,
+    "shuffleTrials": 200,
+    "shuffleMean": 4.005,
+    "shuffleMax": 8,
+    "monteCarloP": 0.004975124378109453,
+    "matches": [
+      {
+        "id": 0,
+        "partner": 13,
+        "function": "and",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 1,
+        "partner": 6,
+        "function": "subtract",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 2,
+        "partner": 8,
+        "function": "xor",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 3,
+        "partner": 12,
+        "function": "minimum",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 4,
+        "partner": 14,
+        "function": "maximum",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 5,
+        "partner": 9,
+        "function": "add",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 6,
+        "partner": 1,
+        "function": "subtract",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 7,
+        "partner": 15,
+        "function": "or",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 8,
+        "partner": 2,
+        "function": "xor",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 9,
+        "partner": 5,
+        "function": "add",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 10,
+        "partner": 11,
+        "function": "equal",
+        "implementation": "bit-serial",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 11,
+        "partner": 10,
+        "function": "equal",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 12,
+        "partner": 3,
+        "function": "minimum",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 13,
+        "partner": 0,
+        "function": "and",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 14,
+        "partner": 4,
+        "function": "maximum",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      },
+      {
+        "id": 15,
+        "partner": 7,
+        "function": "or",
+        "implementation": "native",
+        "heldOutDisagreements": 0
+      }
+    ]
+  },
+  "genome": {
+    "accession": "NC_012920.1",
+    "length": 16569,
+    "ambiguous": 1,
+    "counts": {
+      "A": 5124,
+      "C": 5181,
+      "G": 2169,
+      "T": 4094
+    },
+    "observed": {
+      "A": {
+        "n": 5122,
+        "mean": 3.2329168293635298,
+        "sd": 2.664982922180013,
+        "cv": 0.8243277086421902,
+        "min": 1,
+        "max": 25
+      },
+      "C": {
+        "n": 5179,
+        "mean": 3.196949217995752,
+        "sd": 2.911685606580268,
+        "cv": 0.9107700523331043,
+        "min": 1,
+        "max": 31
+      },
+      "G": {
+        "n": 2167,
+        "mean": 7.632671896631288,
+        "sd": 8.704862000114236,
+        "cv": 1.1404737578142412,
+        "min": 1,
+        "max": 93
+      },
+      "T": {
+        "n": 4092,
+        "mean": 4.047165200391007,
+        "sd": 3.5831792159106204,
+        "cv": 0.8853553137797391,
+        "min": 1,
+        "max": 40
+      }
+    },
+    "geometricCV": {
+      "A": 0.8311011468942296,
+      "C": 0.8290287988944816,
+      "G": 0.9322472757267525,
+      "T": 0.867696462557453
+    },
+    "statistic": 0.05039761484849344,
+    "globalShuffle": {
+      "trials": 200,
+      "mean": 0.000748690992325657,
+      "max": 0.0034229371999718464,
+      "atLeastObserved": 0,
+      "monteCarloP": 0.004975124378109453
+    },
+    "block128Shuffle": {
+      "trials": 200,
+      "mean": 0.041950161119672404,
+      "max": 0.04987285589674061,
+      "atLeastObserved": 0,
+      "monteCarloP": 0.004975124378109453
+    },
+    "movableBlocks": 128
+  },
+  "physical": {
+    "idealCubic": {
+      "points": 125,
+      "n": 125,
+      "mean": 1,
+      "sd": 0,
+      "cv": 0,
+      "min": 1,
+      "max": 1
+    },
+    "jitteredCubic": {
+      "replicates": 100,
+      "meanCV": 0.08081553328804096,
+      "minCV": 0.06874714592220396,
+      "maxCV": 0.09317433394505945
+    },
+    "uniformCube": {
+      "replicates": 100,
+      "meanCV": 0.38789222799939344,
+      "minCV": 0.30558356169138495,
+      "maxCV": 0.4656452657575122
+    },
+    "experimentalCH": {
+      "source": "https://cccbdb.nist.gov/bondlengthmodel2x.asp?basis=1&method=2",
+      "selection": "Experimental rCH entries in displayed excerpt rows 609–630; table sorted by calculation residual, duplicates retained; convenience sample only",
+      "units": "angstrom",
+      "rows": [
+        [
+          "2-chloropropane",
+          1.091
+        ],
+        [
+          "methoxyethane",
+          1.1
+        ],
+        [
+          "methylketene",
+          1.083
+        ],
+        [
+          "aziridine",
+          1.083
+        ],
+        [
+          "methyl formate",
+          1.086
+        ],
+        [
+          "(Z)-2-pentene",
+          1.092
+        ],
+        [
+          "methylene chloride",
+          1.085
+        ],
+        [
+          "fluoroethane",
+          1.09
+        ],
+        [
+          "fluoroethene",
+          1.082
+        ],
+        [
+          "isobutane",
+          1.092
+        ],
+        [
+          "fluoroethane",
+          1.091
+        ],
+        [
+          "methylthioethane",
+          1.09
+        ],
+        [
+          "2-chloropropane",
+          1.092
+        ],
+        [
+          "cyclobutane",
+          1.091
+        ],
+        [
+          "aziridine",
+          1.084
+        ],
+        [
+          "methane",
+          1.087
+        ],
+        [
+          "acetylene",
+          1.063
+        ]
+      ],
+      "n": 17,
+      "mean": 1.0871764705882352,
+      "sd": 0.007500865002021242,
+      "cv": 0.006899399688040317,
+      "min": 1.063,
+      "max": 1.1
+    }
+  }
+}
